@@ -1,0 +1,10 @@
+[project]
+name = "baichuan"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "pymupdf>=2.3",
+    "pymupdf4llm>=2.3",
+    "spire-pdf>=12.10.0",
+]
