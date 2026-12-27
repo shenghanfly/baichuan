@@ -35,3 +35,5 @@ for page in doc:
 doc.save(OUT, garbage=3, deflate=True)
 doc.close()
 print(f"已保存: {OUT}")
+
+### this is for baichuan-7B-Chat, which is a 7B model trained on Chinese data. It can understand and generate Chinese text.
